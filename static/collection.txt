@@ -20,7 +20,8 @@ Nixies:
 - 1x CD26
 - 1x CD28
 - 1x CD61
-- 3x CD66A
+- 1x CD64
+- 5x CD66A
 - 1x CD71LA
 - 4x CD78
 - 4x CD80P
@@ -90,7 +91,8 @@ Nixies:
 - 4x XN3
 - 2x Z510M
 - 3x Z521M (one prototype)
-- 3x Z560M
+- 5x Z560M
+- 1x Z5600M
 - 3x Z5660M
 - 12x Z566M (one labelled ZM1040)
 - 2x Z567M
@@ -112,7 +114,7 @@ Nixies:
 - 3x ZM1042
 - 3x ZM1080
 - 1x ZM1083
-- 1x ZM1100
+- 3x ZM1100
 - 2x ZM1120
 - 2x ZM1175
 - 1x ZM1180
