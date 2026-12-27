@@ -91,8 +91,8 @@ Nixies:
 - 4x XN3
 - 2x Z510M
 - 3x Z521M (one prototype)
-- 5x Z560M
 - 1x Z5600M
+- 5x Z560M
 - 3x Z5660M
 - 12x Z566M (one labelled ZM1040)
 - 2x Z567M
@@ -149,7 +149,7 @@ Dekatrons:
 - 4x ZM1070
 
 Nomotrons:
-- 1x 11TU7
+- 2x 11TU7 
 - 2x G10/241E
 
 Numitrons:
@@ -172,6 +172,7 @@ VFDs:
 - 5x DG10S
 - 1x DG10SI
 - 1x DG12B
+- 1x DG12H
 - 1x DG19E
 - 3x DG8F
 - 1x DP81A
@@ -190,17 +191,20 @@ VFDs:
 - 1x IVL2-7/5
 - 2x IVLM2-5/7
 - 1x LD8109
+- 1x LD8113
 - 1x SP-12A
 - 1x SP10C
 - 4x SP8B
 - 1x Unknown 12 digit VFD
+- 1x Unknown VFD similar to DG12H
 - 1x Unknown VFD similar to IV-18
 - 7x Y1938
 - 3x Y1939
-- 1x Y4075
+- 5x Y4075
 
 Magic Eyes:
 - 1x 1629
+- 1x 1D-E14
 - 1x 6AL7GT
 - 5x 6E1P
 - 4x 6E2
@@ -246,8 +250,10 @@ Other:
 - 15x E1T
 - 1x HB-105
 - ~100x IN-3
+- 1x IV-6 Prototype (?, comma instead of decimal point)
 - 2x Impulsuntersetzer C01 Display Module
 - 1x KR33-01
+- 1x MG-17F
 - 3x MG-17G
 - 6x MG-19B
 - 1x MS-6A (Mosaic Indicator)
@@ -258,6 +264,7 @@ Other:
 - 1x S10S1 (E1T)
 - 7x Telephone Line Busy Indicators
 - 4x Unknown LED Bubble Display
+- 1x Unknown Rectangular CRT
 - 1x Unknown Soviet LCD
 - 1x XC18
 - 1x Z550M
