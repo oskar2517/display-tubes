@@ -173,6 +173,7 @@ VFDs:
 - 1x DG10SI
 - 1x DG12B
 - 1x DG12H
+- 1x DG12H1
 - 1x DG19E
 - 3x DG8F
 - 1x DP81A
@@ -196,7 +197,6 @@ VFDs:
 - 1x SP10C
 - 4x SP8B
 - 1x Unknown 12 digit VFD
-- 1x Unknown VFD similar to DG12H
 - 1x Unknown VFD similar to IV-1
 - 1x Unknown VFD similar to IV-18
 - 7x Y1938
