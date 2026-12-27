@@ -3,7 +3,7 @@ Nixies:
 - 3x 7977/B-4032
 - 1x 8422 (B-5991)
 - 8x 8423 (B-6091)
-- 3x B-5092
+- 2x B-5092
 - 2x B-5441
 - 1x B-5441A
 - 1x B-5750
@@ -81,7 +81,6 @@ Nixies:
 - 1x SIMULATEDO Tube
 - 6x SZ-8
 - 1x TAF1317A
-- 1x Unknown like 6844A
 - 1x Unknown like ZM1020
 - 1x Unknown like ZM1180
 - 1x XN1
@@ -198,6 +197,7 @@ VFDs:
 - 4x SP8B
 - 1x Unknown 12 digit VFD
 - 1x Unknown VFD similar to DG12H
+- 1x Unknown VFD similar to IV-1
 - 1x Unknown VFD similar to IV-18
 - 7x Y1938
 - 3x Y1939
